@@ -9,7 +9,6 @@ const NewsBoard = ({ category }) => {
       const url = `https://newsapi.org/v2/top-headlines?country=us&category=${category}&apiKey=a77dccf3024446acbdeae5fab783f79b`;
 
 // const url = `https://newsapi.org/v2/top-headlines?country=us&category=${category}&apiKey=${import.meta.env.VITE_API_KEY}`;
-
       try {
         const response = await fetch(url);
         const data = await response.json();
