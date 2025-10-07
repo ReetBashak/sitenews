@@ -1,4 +1,7 @@
 📰 NewsMag - A React News Application
+
+**Project Preview :**
+https://github.com/user-attachments/assets/0e7466cc-276a-4645-8fb0-475b5d0c2bf0
 A sleek, responsive news dashboard built with React and Bootstrap, utilizing the News API to fetch and display live, categorized headlines from the US.
 
 ✨ Features
